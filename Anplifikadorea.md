@@ -4,5 +4,34 @@ Anplifikadorea, gailu elektroniko bat da, kasu honetan, audio-seinale ahul bat h
 ![](https://www.db-systems.es/wp-content/uploads/2020/04/952080_side1_1.jpg)
 
 
+
 # TDA7297
 TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi audio kanaleko anplifikadore integratua da, 15W-ko irteera-potentzia emateko gai dena, beste motako funtzioak ditu stan-by eta mute bezala.
+
+![](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F0218585-01)
+
+
+# Beharrezko materialak:
+
+* Kondentsadoreak:
+   - 1X 100nf
+   - 1X 1000uf
+   - 1x 100uf
+   - 2X 2,2uf
+
+* Erresistentziak:
+   - 1X 1,8K 
+   - 2X 47k
+   - 2X 10k aldakorra
+
+* Bestelakoak:
+   - 1X TDA7297 anplifikadorea
+   - 1X Led diodo
+   - 3X 1x2 konektorea
+   - 3X 1x3 konektorea
+
+
+# Diseinua
+
+Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin behar dugu, horretarako ""[Proteus] (https://www.labcenter.com/)"" izeneko softwarea erabiliko dugu, kontretuago "Proteus 8 Professional" bertsioa
+
