@@ -11,7 +11,7 @@ TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi aud
 ![](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F0218585-01)
 
 
-# Beharrezko materialak:
+# Beharrezko materialak
 
 * Kondentsadoreak:
    - 1X 100nf
@@ -33,9 +33,12 @@ TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi aud
 
 # Diseinua
 
-Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin behar dugu, horretarako "Proteus" izeneko softwarea erabiliko dugu, kontretuago "Proteus 8 Professional" bertsioa, software honekin guk nahi dugun zirkuitoak diseinatu ditzazkegu eskema naiz PCB moduan.
+Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin behar dugu, horretarako "Proteus" izeneko softwarea erabiliko dugu, kontretuago "Proteus 8 Professional" bertsioa, software honekin guk nahi dugun zirkuitoak diseinatu eta simulatu ditzazkegu eskeman naiz PCB moduan.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcKG7oUVsvKyMCwv7gZ_HuVr91bSFid5xGFA&s)
+
+
+Diseinuarekin hasteko, lehenik aplikazioa irekiko dugu eta erabiliko ditugun materialak ipintzen joango gara
 
 
 
