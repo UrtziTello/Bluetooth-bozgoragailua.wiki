@@ -28,10 +28,4 @@ Bestelakoak:
 -3X 1X2 konektorea.
 
 
--10uF kondentsadorea x2
-
-
--100nF kondentsadorea x2
-
-
 [Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua)
