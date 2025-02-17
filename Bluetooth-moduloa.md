@@ -16,3 +16,8 @@ Esan bezala gure proiektuan erabiliko dugun bluetooth bertsioa 5.0 da.
 Bluetooth 5.0 teknologiak hainbat ezaugarri baliagarriak izango zaizkigunak eskaintzen ditu, horien artean bereizgarriak dira distantzia handiagoan eta abiadura azkarragoan datuak transmititzeko duen gaitasuna. Aurreko bertsioekin konparatuz, irismen bikoitza eskaintzen du (240 metro ingurura iritsi daiteke baldintza idealetan), eta datuak bi aldiz azkarrago transmititzen ditu, 2 Mbps-ko abiadurarekin. Horrela, gailuen arteko komunikazioa eraginkorragoa eta fidagarriagoa bihurtzen da.
 
 Gainera, interferentzia gutxiago sortzen du, Wi-Fi bezalako beste teknologiekin hobeto uztartuz eta konexio egonkorragoak eskainiz. Horrek erabiltzaileari esperientzia hobea bermatzen dio, batez ere audio-gailuetan gure kasua den bezala, non kalitate handiko soinua transmititzen den konexioa eten gabe. Bluetooth 5.0 gailu anitzekin aldi berean lan egiteko ere gai da, adibidez, bi bozgorailu edo entzungailu batera konektatzeko aukera emanez. Ezaugarri horiek guztiek teknologia hau aproposa bihurtzen dute hainbat aplikazio modernotan erabiltzeko.
+
+
+### Audioa eta Bluetooth-a
+
+Proiektuan hainbat arazo izan ditugu, horietako bat bluetooth-ak duen audio transmisioa da. Guk mobila moduloarekin konektaturik gaudela eta musika bat ipintzen dugunean musika hori seinale digital batez transmititzen da eta hartu genuen lehenengo moduloak ez zuen analogikora (anplifikagailurako behar dugun seinale mota) aldatzen beraz, funtzio hori betetzen duen modulo bat erosi genuen, modulo hori xh-a251 da.
