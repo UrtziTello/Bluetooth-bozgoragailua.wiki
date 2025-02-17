@@ -1,7 +1,7 @@
 Proiektu honetan 15V, 5V eta 3,3V-ko elikadura behar dugu osagai gustiak elikatzeko.
 
 
-**# Beharrezko materiala**
+# **Beharrezko materiala**
 
 
 -15V/5A-ko elikatze iturria.
