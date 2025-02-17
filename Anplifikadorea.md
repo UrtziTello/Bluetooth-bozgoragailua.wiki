@@ -6,7 +6,7 @@ Anplifikadorea, gailu elektroniko bat da, kasu honetan, audio-seinale ahul bat h
 
 
 # TDA7297
-TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi audio kanaleko anplifikadore integratua da, 15W-ko irteera-potentzia emateko gai dena, beste motako funtzioak ditu stan-by eta mute bezala.
+TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi audio kanaleko anplifikadore integratua da, 15W-ko irteera-potentzia emateko gai dena, beste motako funtzioak ditu stand-by eta mute bezala.
 
 ![](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F0218585-01)
 
@@ -33,7 +33,7 @@ TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi aud
 
 # Diseinua
 
-Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin behar dugu, horretarako "Proteus" izeneko softwarea erabiliko dugu, kontretuago "Proteus 8 Professional" bertsioa, software honekin guk nahi dugun zirkuitoak diseinatu eta simulatu ditzazkegu eskeman naiz PCB moduan.
+Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin behar dugu, horretarako "Proteus" izeneko softwarea erabiliko dugu, konkretuago "Proteus 8 Professional" bertsioa, software honekin guk nahi dugun zirkuitoak diseinatu eta simulatu ditzazkegu eskeman naiz PCB moduan.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcKG7oUVsvKyMCwv7gZ_HuVr91bSFid5xGFA&s)
 
