@@ -36,6 +36,7 @@ TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi aud
 Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin behar dugu, horretarako "Proteus" izeneko softwarea erabiliko dugu, kontretuago "Proteus 8 Professional" bertsioa, software honekin guk nahi dugun zirkuitoak diseinatu eta simulatu ditzazkegu eskeman naiz PCB moduan.
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcKG7oUVsvKyMCwv7gZ_HuVr91bSFid5xGFA&s)
+
 [Hemen duzue proteus erabiltzeko tutorial bat.](https://www.youtube.com/watch?v=Oo_2J2traQc&list=PLHD-Q7DS0lI1pOAEhqOgwJvIWe8qQNAd8)
 
 
