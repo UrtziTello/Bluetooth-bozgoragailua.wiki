@@ -21,3 +21,11 @@ Gainera, interferentzia gutxiago sortzen du, Wi-Fi bezalako beste teknologiekin 
 ### Audioa eta Bluetooth-a
 
 Proiektuan hainbat arazo izan ditugu, horietako bat bluetooth-ak duen audio transmisioa da. Guk mobila moduloarekin konektaturik gaudela eta musika bat ipintzen dugunean musika hori seinale digital batez transmititzen da eta hartu genuen lehenengo moduloak ez zuen analogikora (anplifikagailurako behar dugun seinale mota) aldatzen beraz, funtzio hori betetzen duen modulo bat erosi genuen, modulo hori xh-a251 da.
+
+
+
+### XH-a251
+
+![](https://img.alicdn.com/imgextra/i3/2787228717/O1CN01XB5aFy2EGRNKl4bgX_!!2787228717.jpg)
+
+Erabilitako moduloa XH-a251 izan da
