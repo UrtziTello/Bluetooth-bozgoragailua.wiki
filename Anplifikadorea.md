@@ -42,6 +42,9 @@ Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin beha
 
 
 Diseinuarekin hasteko, lehenik aplikazioa irekiko dugu eta erabiliko ditugun materialak ipintzen joango gara
+![](https://i.imgur.com/wX4D2mE.png)
+
+
 
 
 
