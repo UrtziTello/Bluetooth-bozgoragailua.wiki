@@ -1,4 +1,4 @@
-Proiektu honetan 15V, 5V eta 3,3V-ko elikadura behar dugu osagai gustiak elikatzeko.
+Proiektu honetan 15V, 5V eta 3,3V-ko elikadura behar dugu osagai guztiak elikatzeko.
 
 
 Diseinu hau egin dugu proteusen:
@@ -18,14 +18,14 @@ PCB hau egin dugu:
 # **Beharrezko materiala**
 
 Kondentsadoreak:
--2X 10uF
--2X 100nF
+* 2X 10uF
+* 2X 100nF
 
 Bestelakoak:
--1X 15V/5A-ko elikatze iturria.
--1X 7805(5V regulatzailea).
--1X LM1117(3,3V regulatzailea).
--3X 1X2 konektorea.
+* 1X 15V/5A-ko elikatze iturria.
+* 1X 7805(5V regulatzailea).
+* 1X LM1117(3,3V regulatzailea).
+* 3X 1X2 konektorea.
 
 
 [Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua)
