@@ -27,6 +27,20 @@ PCB hau erabiliko dugu 1088AS matriz-ak konektatzeko.
 # **ARDUINO**
 
 
+**¿Para qué sirve Arduino?**
+
+
+Arduino se usa para desarrollar proyectos electrónicos, automatización y prototipos.
+
+
+**Nola funtzionatzen du?**
+
+
+-Konektatu sentsoreak edo gailuak Arduino plakara.
+-Idatzi kodea Arduino IDEn.
+-Igo kodea plakara USB bidez.
+-Exekutatu programa Arduinok gailuak kontrola ditzan.
+
 
 # **BEHARREZKO MATERIALA**
 
