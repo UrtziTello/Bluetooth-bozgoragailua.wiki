@@ -18,6 +18,7 @@ PCB hau egin dugu:
 # **Beharrezko materiala**
 
 
+
 -15V/5A-ko elikatze iturria.
 
 
