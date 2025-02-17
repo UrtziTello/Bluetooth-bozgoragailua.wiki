@@ -17,3 +17,5 @@ Lehenengo pina izango da erlaitz bat dagoen aldean.
 -1088AS x2
 
 -220Ω x32
+
+-Arduino kableak x32
