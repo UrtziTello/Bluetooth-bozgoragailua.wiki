@@ -19,3 +19,5 @@ Lehenengo pina izango da erlaitz bat dagoen aldean.
 -220Ω x32
 
 -Arduino kableak x32
+
+-Arduino uno
