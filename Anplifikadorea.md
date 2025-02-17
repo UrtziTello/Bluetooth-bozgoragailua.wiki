@@ -11,7 +11,7 @@ TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi aud
 ![](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F0218585-01)
 
 
-# Beharrezko materialak
+# Beharrezko materiala
 
 * Kondentsadoreak:
    - 1X 100nf
