@@ -20,3 +20,6 @@ Proiektu honetan 15V, 5V eta 3,3V-ko elikadura behar dugu osagai gustiak elikatz
 
 
 -100nF kondentsadorea x2
+
+
+[Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua)
