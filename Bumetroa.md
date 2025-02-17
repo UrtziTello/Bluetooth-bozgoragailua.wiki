@@ -14,13 +14,12 @@ Lehenengo pina izango da erlaitz bat dagoen aldean.
 
 # **BEHARREZKO MATERIALA**
 
--1088AS x2
+Erresistentziak:
+* 220Ω x32
+Bestelakoak:
 
--220Ω x32
-
--Arduino kableak x32
-
--Arduino uno
-
+* 088AS x2
+* Arduino uno
+* Arduino kableak x32
 
 [Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua)
