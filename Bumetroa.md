@@ -16,6 +16,7 @@ Lehenengo pina izango da erlaitz bat dagoen aldean.
 
 Erresistentziak:
 * 220Ω x32
+
 Bestelakoak:
 
 * 088AS x2
