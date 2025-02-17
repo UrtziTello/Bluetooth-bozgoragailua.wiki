@@ -21,6 +21,9 @@ Pin-ak jartzen dugu PCB-a egiterako orduan 1088AS pin-ak konektatu ahal izateko.
 ![image](https://github.com/user-attachments/assets/00c8609f-d523-4963-8093-ab369f40403a)
 
 
+PCB hau erabiliko dugu 1088AS matriz-ak konektatzeko.
+
+
 
 # **BEHARREZKO MATERIALA**
 
