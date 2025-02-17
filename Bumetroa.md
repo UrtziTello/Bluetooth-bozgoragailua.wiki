@@ -21,3 +21,6 @@ Lehenengo pina izango da erlaitz bat dagoen aldean.
 -Arduino kableak x32
 
 -Arduino uno
+
+
+[Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua)
