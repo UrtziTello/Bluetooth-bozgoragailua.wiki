@@ -47,6 +47,11 @@ Diseinuarekin hasteko, lehenik aplikazioa irekiko dugu eta erabiliko ditugun mat
 
 [Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua)
 
+Material guztiak ipini eta gero hauen konexioekin jarriko gara eta hurrengo irudiaren bezala konektatuko ditugu atal guztiak
+
+![](https://i.imgur.com/Jltp9av.png)
+
+
 
 
 
