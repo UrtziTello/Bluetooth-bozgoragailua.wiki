@@ -17,18 +17,15 @@ PCB hau egin dugu:
 
 # **Beharrezko materiala**
 
+Kondentsadoreak:
+-2X 10uF
+-2X 100nF
 
-
--15V/5A-ko elikatze iturria.
-
-
--7805(5V regulatzailea).
-
-
--LM1117(3,3V regulatzailea).
-
-
--Biko konektorea x3.
+Bestelakoak:
+-1X 15V/5A-ko elikatze iturria.
+-1X 7805(5V regulatzailea).
+-1X LM1117(3,3V regulatzailea).
+-3X 1X2 konektorea.
 
 
 -10uF kondentsadorea x2
