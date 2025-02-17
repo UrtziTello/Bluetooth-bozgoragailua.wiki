@@ -52,6 +52,9 @@ Material guztiak ipini eta gero hauen konexioekin jarriko gara eta hurrengo irud
 Zirkuitoa  eskematikoki egin eta gero zirkuitoa PCB moduan diseinatuko dugu, diseinu hau gure plaka fresatzeko baliagarria izango zaigu, horretarako hemen duzue PCB-a egiteko tutorial bat:
 [tutoriala](https://www.youtube.com/watch?v=GYAHwYUUs34)
 
+PCB-a egin eta ondoren antzekoa den diseinu batera ailegatuko gara:
+![](https://i.imgur.com/w3FP5m5.png)
+
 
 
 
