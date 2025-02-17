@@ -1,9 +1,10 @@
 ### Bluetooth?
 
+
 Bluetooth-a gailu elektronikoen arteko datuak eta ahotsa hari gabeko modu eraginkorrean trukatzeko erabiltzen den komunikazio-teknologia estandarra da, teknologia honek maiztasun baxuko irrati-uhinak erabiltzen ditu transmisiorako (2.4 GHz ISM (Industrial, Scientific and Medical) bandan oinarritzen da
 ).
 
-Bluetooth teknologia denbora guztian garatzen dijoan teknologia mota da, bertsio guztiak transmisioaren abiadura eta luzeerak handitzen teknologia geroz eta baliagarria bilakatuz proiektu mota desberdin askotarako. Gure kasuan erositako bluetooth moduloa 5.0 bertsioa erabiltzen 
+Bluetooth teknologia denbora guztian garatzen dijoan teknologia mota da, bertsio guztiak transmisioaren abiadura eta luzeerak handitzen, teknologia geroz eta baliagarria bilakatuz proiektu mota desberdin askotarako. Gure kasuan erositako bluetooth moduloa 5.0 bertsioa erabiltzen du.
 
 
 
@@ -30,6 +31,6 @@ Proiektuan hainbat arazo izan ditugu, horietako bat bluetooth-ak duen audio tran
 
 Erabilitako moduloa XH-a251 izan da eta lehen aipatutako arazoak sahiesteko baliagarria egin zaigu, mobilatik konektatu eta anplifikagailura seinale analogikoa iristeko modulo gomendagarria da.
 
-Oso erabilera erraza du moduloak LED argi indikadore bat izango du piztuta dagoenean piztu-itzaliak eginez eta mobila koektatzen dugunean argi hori estatikoki finkatuko da, hau moduloaren sarrera bezala. Moduloak irtera bezala lau konexio ditu (estereo delako) horiek ezker eta eskubiko positibo nahiz negatiboak dira.
+Oso erabilera erraza du moduloak LED argi indikadore bat izango du piztuta dagoenean piztu-itzaliak eginez eta mobila koektatzen dugunean argi hori estatikoki finkatuko da (hau moduloaren sarrera bezala). Moduloak irtera bezala lau konexio ditu (estereo delako) horiek ezker eta eskubiko positibo nahiz negatiboak dira.
 
 Azkenik, aipagarriak dira bolumena igo-jaitsi eta aurrera edo atzera joateko funtzioak, proiektuan ez erabili arren beste gauzetarako baliagarriak izan daitezke aukera horiek.
