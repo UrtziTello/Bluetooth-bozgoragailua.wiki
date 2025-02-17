@@ -1,4 +1,4 @@
-Hemen aurkituko duzu behar duzun materiala proiektu honentzako amplifikagailua egiteko:
+Hemen aurkituko duzu behar duzun materiala proiektu honentzako amplifikagailua egiteko:* * * 
 **-Kondentsadoreak:**
  -1k uF polarizatua.
  -100nF
