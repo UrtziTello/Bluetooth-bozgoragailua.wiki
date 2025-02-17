@@ -27,10 +27,10 @@ PCB hau erabiliko dugu 1088AS matriz-ak konektatzeko.
 # **ARDUINO UNO**
 
 
-**¿Para qué sirve Arduino?**
+**¿Zertarako balio du Arduino?**
 
 
-Arduino se usa para desarrollar proyectos electrónicos, automatización y prototipos.
+Arduino elektronika, automotizazio eta prototipo proiektuak garatzeko erabiltzen da.
 
 
 **Nola funtzionatzen du?**
