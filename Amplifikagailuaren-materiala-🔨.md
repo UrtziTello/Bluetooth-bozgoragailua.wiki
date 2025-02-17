@@ -5,7 +5,6 @@ Hemen aurkituko duzu behar duzun materiala proiektu honentzako amplifikagailua e
 
 **-Kondentsadoreak:**
 
-
  -1k uF polarizatua.
 
  -100nF
