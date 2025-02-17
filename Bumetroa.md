@@ -37,8 +37,14 @@ Arduino se usa para desarrollar proyectos electrónicos, automatización y proto
 
 
 -Konektatu sentsoreak edo gailuak Arduino plakara.
+
+
 -Idatzi kodea Arduino IDEn.
+
+
 -Igo kodea plakara USB bidez.
+
+
 -Exekutatu programa Arduinok gailuak kontrola ditzan.
 
 
