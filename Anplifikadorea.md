@@ -58,6 +58,8 @@ PCB-a egin eta ondoren antzekoa den diseinu batera ailegatuko gara:
 Jada anplifikagailuaren diseinua dugula eta plaka fresatuta dagoela lehen aipaturiko materialak soldatzen hasiko gara. Azkenik, dena soldaturik dugula elikadura eta audio sarrera-irteerak konektatuko ditugu gure anplifikadorea erabiltzeko prest egonez.  
 
 
+[Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua/wiki)
+
 
 
 
