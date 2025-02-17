@@ -38,6 +38,7 @@ Materialak ikusi eta gero hauek nola kokatu eta konektatu haien artean egin beha
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcKG7oUVsvKyMCwv7gZ_HuVr91bSFid5xGFA&s)
 
 
+
 Diseinuarekin hasteko, lehenik aplikazioa irekiko dugu eta erabiliko ditugun materialak ipintzen joango gara
 
 
