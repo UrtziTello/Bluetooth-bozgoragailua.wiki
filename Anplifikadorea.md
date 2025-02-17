@@ -45,6 +45,9 @@ Diseinuarekin hasteko, lehenik aplikazioa irekiko dugu eta erabiliko ditugun mat
 ![](https://i.imgur.com/wX4D2mE.png)
 
 
+[Itzuli](https://github.com/UrtziTello/Bluetooth-bozgoragailua)
+
+
 
 
 
