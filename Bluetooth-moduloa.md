@@ -3,4 +3,14 @@
 Bluetooth-a gailu elektronikoen arteko datuak eta ahotsa hari gabeko modu eraginkorrean trukatzeko erabiltzen den komunikazio-teknologia estandarra da, teknologia honek maiztasun baxuko irrati-uhinak erabiltzen ditu transmisiorako (2.4 GHz ISM (Industrial, Scientific and Medical) bandan oinarritzen da
 ).
 
-Bluetooth teknologia denbora guztian garatzen dijoan teknologia mota da, bertsio guztiak transmisioaren abiadura eta luzeerak handitzen teknologia geroz eta baliagarria bilakatuz proiektu mota desberdin askotarako
+Bluetooth teknologia denbora guztian garatzen dijoan teknologia mota da, bertsio guztiak transmisioaren abiadura eta luzeerak handitzen teknologia geroz eta baliagarria bilakatuz proiektu mota desberdin askotarako. Gure kasuan erositako bluetooth moduloa 5.0 bertsioa erabiltzen 
+
+
+
+### Bluetooth gure proiektuan
+
+Esan bezala gure proiektuan erabiliko dugun bluetooth bertsioa 5.0 da.
+
+Bluetooth 5.0 teknologiak hainbat ezaugarri baliagarriak izango zaizkigunak eskaintzen ditu, horien artean bereizgarriak dira distantzia handiagoan eta abiadura azkarragoan datuak transmititzeko duen gaitasuna. Aurreko bertsioekin konparatuz, irismen bikoitza eskaintzen du (240 metro ingurura iritsi daiteke baldintza idealetan), eta datuak bi aldiz azkarrago transmititzen ditu, 2 Mbps-ko abiadurarekin. Horrela, gailuen arteko komunikazioa eraginkorragoa eta fidagarriagoa bihurtzen da.
+
+Gainera, interferentzia gutxiago sortzen du, Wi-Fi bezalako beste teknologiekin hobeto uztartuz eta konexio egonkorragoak eskainiz. Horrek erabiltzaileari esperientzia hobea bermatzen dio, batez ere audio-gailuetan gure kasua den bezala, non kalitate handiko soinua transmititzen den konexioa eten gabe. Bluetooth 5.0 gailu anitzekin aldi berean lan egiteko ere gai da, adibidez, bi bozgorailu edo entzungailu batera konektatzeko aukera emanez. Ezaugarri horiek guztiek teknologia hau aproposa bihurtzen dute hainbat aplikazio modernotan erabiltzeko.
