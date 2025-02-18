@@ -14,6 +14,17 @@ Hauek dira TDA7297-ak dituen pinak:
 
 ![](https://i.imgur.com/R0kH6nG.png)
 
+1: 1 bozgoragailuaren sarrera positiboa
+2: 1 bozgoragailuaren sarrer negatiboa
+3 eta 13: elikadura
+4: sarrera kanale 1
+5 , 10 eta 11: ez konektatu
+6: MUTE
+7: STND-BY
+8 eta 9: GND-ra konektatu
+12: sarrera kanale 2
+14: 2bozgoragailuaren sarrera negatiboa
+15: 2 bozgoragailuaren sarrera positiboa
 
 # Beharrezko materiala
 
