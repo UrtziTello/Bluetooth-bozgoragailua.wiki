@@ -76,7 +76,7 @@ PCB-a egin eta ondoren antzekoa den diseinu batera ailegatuko gara:
 
 Jada anplifikagailuaren diseinua dugula eta plaka fresatuta dagoela lehen aipaturiko materialak soldatzen hasiko gara. Azkenik, dena soldaturik dugula erabiltzen hasi ahal izateko gauzak konektatu beharko ditugu. 
 
-# Konexioak:
+# Konexioak
 
 * Elikadura: Power izeneko konektorea (diseinuan positiboa eta negatiboa adierazten da)
 * Audio sarrera: J1 izenek konektorea
