@@ -1,4 +1,4 @@
-# **ZER DA?**
+# **Zer da?**
 
 
 Bumetro bat audio-seinale baten maila neurtzen eta bistaratzen duen gailu bat da, normalean dezibeletan (dB). Bolumen-neurgailu ere dei dakioke.
@@ -23,7 +23,7 @@ Pin-ak jartzen dugu PCB-a egiterako orduan 1088AS pin-ak konektatu ahal izateko.
 PCB hau erabiliko dugu 1088AS matriz-ak konektatzeko.
 
 
-# **ARDUINO UNO**
+# **Arduino UNO**
 
 
 **¿Zertarako balio du Arduino?**
@@ -47,7 +47,7 @@ Arduino elektronika, automotizazio eta prototipo proiektuak garatzeko erabiltzen
 -Exekutatu programa Arduinok gailuak kontrola ditzan.
 
 
-# **BEHARREZKO MATERIALA**
+# **Beharrezko materiala**
 
 Erresistentziak:
 * 220Ω x32
