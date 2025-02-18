@@ -1,4 +1,4 @@
-Ongi etorri Bluetooth-bozgoragailuaren wikira! Hemen topatuko duzu nola garatu dugun proiektua! Lautal desberdinetan
+Ongi etorri Bluetooth-bozgoragailuaren wikira! Hemen topatuko duzu nola garatu dugun proiektua! Lau atal desberdinetan
 
 
 
