@@ -47,6 +47,7 @@ Diseinuarekin hasteko, lehenik aplikazioa irekiko dugu eta erabiliko ditugun mat
 
 Material guztiak ipini eta gero hauen konexioekin jarriko gara eta hurrengo irudiaren bezala konektatuko ditugu atal guztiak
 
+![](https://i.imgur.com/3A1oUfT.png)
 ![](https://i.imgur.com/Jltp9av.png)
 
 Zirkuitoa  eskematikoki egin eta gero zirkuitoa PCB moduan diseinatuko dugu, diseinu hau gure plaka fresatzeko baliagarria izango zaigu, horretarako hemen duzue PCB-a egiteko tutorial bat:
