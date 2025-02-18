@@ -1,5 +1,5 @@
 # Zer da?
-Anplifikadorea, gailu elektroniko bat da, kasu honetan, audio-seinale ahul bat hartu eta haren potentzia handitzen duena, bozgorailu edo irteera-sistema bat behar bezala elikatu ahal izateko.
+Anplifikadorea gailu elektroniko bat da, eta bere funtzioa audio-seinale ahulak hartzea eta horien potentzia handitzea da. Horrela, bozgorailu edo beste irteera-sistema bat behar bezala funtzionatzeko moduan jartzen du, soinuaren kalitatea eta bolumena hobetuz. Anplifikadoreak, seinaleak indartzen ditu, eta horri esker, audioa garbi eta potente entzun daiteke.
 
 ![](https://www.db-systems.es/wp-content/uploads/2020/04/952080_side1_1.jpg)
 
@@ -7,6 +7,9 @@ Anplifikadorea, gailu elektroniko bat da, kasu honetan, audio-seinale ahul bat h
 
 # TDA7297
 TDA7297 izan da gure proiekturako erabiliko dugun anplifikadorea, TDA7297 bi audio kanaleko anplifikadore integratua da, 15W-ko irteera-potentzia emateko gai dena, beste motako funtzioak ditu stand-by eta mute bezala.
+
+
+Gure proiekturako aukeratu dugun anplifikadorea TDA7297 izan da, bi audio kanaleko anplifikadore integratua da. TDA7297-ak 2X15W-ko irteera-potentzia eskaintzen du, bolumen altuetan eta soinu garbiarekin entzutea ahalbidetuz. Horrez gain, hainbat funtzio praktiko ditu, hala nola stand-by eta mute moduak audioaren kontrola errazago kudeatzeko aukera emanez. Anplifikadore honek eraginkortasun eta kalitate handiko errendimendua eskaintzen du, eta egokia da gure proiektuaren audio-esperientzia gauzatzeko.
 
 ![](https://res.cloudinary.com/rsc/image/upload/b_rgb:FFFFFF,c_pad,dpr_1.0,f_auto,q_auto,w_700/c_pad,w_700/F0218585-01)
 
