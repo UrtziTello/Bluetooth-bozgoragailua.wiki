@@ -6,6 +6,7 @@ Bumetro bat audio-seinale baten maila neurtzen eta bistaratzen duen gailu bat da
 
 # **1088AS**
 
+1088AS Arduino eta beste mikroprozesadoreekin erabiltzeko oso ezaguna den 8x8 LED matrize modulu bat da. LEDak antolatzeko sareta bat eskaintzen du, pantaila txikietan testuak, grafikoak edo animazioak erakusteko, gure kasuan abestiarekin mugituko dira LED-ak.
 
 ![AR0133-Matriz-8X8-Diagrama-Arduino-1](https://github.com/user-attachments/assets/274a1d2e-b4c1-4f07-bb0b-82d274cc437e)
 
