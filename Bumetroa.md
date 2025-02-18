@@ -22,7 +22,7 @@ Konektoreak jarriko ditugu PCB-a egiterako orduan 1088AS pin-ak konektatu ahal i
 ![image](https://github.com/user-attachments/assets/00c8609f-d523-4963-8093-ab369f40403a)
 
 
-PCB hau erabiliko dugu 1088AS matriz-ak konektatzeko.
+PCB-aren diseinu hau erabiliko dugu 1088AS matriz-ak konektatzeko, beraz, fresatu ondoren beharrezko materialak soldatuko ditugu. Ondoren arduinorekin funtzionatzeko ipinitako J1 eta J2 konektoreetan (ordena errespetatuz) kableatzen joango gara, hau egin eta gero jada kontrolagarria izango litzateke arduino bitartez.
 
 
 # **Arduino UNO**
@@ -31,7 +31,7 @@ PCB hau erabiliko dugu 1088AS matriz-ak konektatzeko.
 **¿Zertarako balio du Arduino?**
 
 
-Arduino elektronika, automotizazio eta prototipo proiektuak garatzeko erabiltzen da.
+Arduino Uno mikrokontroladore bat da, garapen-plataforma irekia eta erraza, hainbat proiektu elektroniko eta robotiko sortzeko erabiltzen dena. Plaka honek programazio bidez kontrolatzen diren hainbat sentsore, motorrak eta bestelako osagai elektroniko konektatzeko aukera ematen du. Arduino Unok USB bidez konektatzen da ordenagailuarekin, eta bertan idatzitako kodea kargatu eta exekutatu daiteke.
 
 
 **Nola funtzionatzen du?**
@@ -47,6 +47,8 @@ Arduino elektronika, automotizazio eta prototipo proiektuak garatzeko erabiltzen
 
 
 -Exekutatu programa Arduinok gailuak kontrola ditzan.
+
+Guk egindako programa erabili izan naiz gero egin klik [hemen](https://github.com/UrtziTello/Bluetooth-bozgoragailua/tree/main/Dokumentazioa/Boometer)
 
 
 # **Beharrezko materiala**
