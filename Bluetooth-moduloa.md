@@ -1,4 +1,4 @@
-### Bluetooth?
+# Bluetooth?
 
 
 Bluetooth-a gailu elektronikoen arteko datuak eta ahotsa hari gabeko modu eraginkorrean trukatzeko erabiltzen den komunikazio-teknologia estandarra da, teknologia honek maiztasun baxuko irrati-uhinak erabiltzen ditu transmisiorako (2.4 GHz ISM (Industrial, Scientific and Medical) bandan oinarritzen da
@@ -8,7 +8,7 @@ Bluetooth teknologia denbora guztian garatzen dijoan teknologia mota da, bertsio
 
 
 
-### Bluetooth gure proiektuan
+# Bluetooth gure proiektuan
 
 Esan bezala gure proiektuan erabiliko dugun bluetooth bertsioa 4.2 da.
 
@@ -19,13 +19,13 @@ Bluetooth 4.2 teknologia aurreratuak hainbat ezaugarri nabarmen eskaintzen dizki
 Azkenik, Bluetooth 4.2-k konexio prozesua ere hobetu du; gailuak elkarrekin azkarrago konektatzen dira eta esteka egonkorragoak eta sendoagoak sortzen dira, esperientzia leunago eta fidagarriago bat eskainiz erabiltzaileei. Hau guztia energia-eraginkortasuna mantenduz egiten du, gailuen bateriaren bizitza luzatuz edo kontsumo baxu batzuk bermatuz.
 
 
-### Audioa eta Bluetooth-a
+# Audioa eta Bluetooth-a
 
 Proiektuan hainbat arazo izan ditugu, horietako bat bluetooth-ak duen audio transmisioa da. Guk mobila moduloarekin konektaturik gaudela eta musika bat ipintzen dugunean musika hori seinale digital batez transmititzen da eta hartu genuen lehenengo moduloak ez zuen analogikora (anplifikagailurako behar dugun seinale mota) aldatzen beraz, funtzio hori betetzen duen modulo bat erosi genuen, modulo hori xh-a251 da.
 
 
 
-### XH-a251
+# XH-a251
 
 ![](https://img.alicdn.com/imgextra/i3/2787228717/O1CN01XB5aFy2EGRNKl4bgX_!!2787228717.jpg)
 
