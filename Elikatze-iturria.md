@@ -1,4 +1,4 @@
-Proiektu honetan 15V, 5V eta 3,3V-ko elikadura behar dugu osagai guztiak elikatzeko.
+Elikatze-iturri batek energia elektrikoa hornitzen du gailu elektronikoek behar duten tentsio eta korronte mailara egokituz, segurtasunez eta modu egonkorrean funtzionatzeko eta proiektu honetan 15V (anplifikagailua), 5V (arduino) eta 3,3V-ko (bluetooth moduloa) elikadura behar dugu osagai guztiak elikatzeko.
 
 
 Diseinu hau egin dugu proteusen:
